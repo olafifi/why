@@ -2,3 +2,4 @@
 /describe-a-decision/** -text
 /skill.zip binary
 /README.md text eol=lf
+/prompt.txt text eol=lf
