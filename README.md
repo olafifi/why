@@ -6,14 +6,16 @@
 
 自己做的，就聊当时为什么多看了一眼。AI 起草的，就看看你最后改了哪一句。用过 Skill 的，可以一起查它漏了哪一步。几种方式混着用也行。最后留下一条下次能直接用的提醒。
 
-## 领取 v3.1
+第一次聊出一条有用的经验后，它会主动问你要不要定期复盘。看得到你有多份工作 Skill 时，它还会邀请你一起盘点。可以只盘点一次、选定期复盘、两项都选，或聊到这里。安装时不会启动任务。
 
-**[下载完整安装包](https://raw.githubusercontent.com/olafifi/why/v3.1/skill.zip)**　·　[查看 Skill 目录](https://github.com/olafifi/why/tree/v3.1/describe-a-decision)　·　[阅读访谈规则](describe-a-decision/SKILL.md)
+## 领取 v3.2
+
+**[下载完整安装包](https://raw.githubusercontent.com/olafifi/why/v3.2/skill.zip)**　·　[查看 Skill 目录](https://github.com/olafifi/why/tree/v3.2/describe-a-decision)　·　[阅读访谈规则](describe-a-decision/SKILL.md)
 
 在能访问 GitHub 的 Codex 里复制这句话。
 
 ```text
-请用 $skill-installer 安装 https://github.com/olafifi/why/tree/v3.1/describe-a-decision 里的完整 Skill。已有同名版本就先告诉我差异，别直接覆盖。装好后，请阅读这份 Skill，从我最近做过的一件事开始采访我，一次问一个问题。
+请用 $skill-installer 安装 https://github.com/olafifi/why/tree/v3.2/describe-a-decision 里的完整 Skill。已有同名版本就先告诉我差异，别直接覆盖。装好后，请阅读这份 Skill，从我最近做过的一件事开始采访我，一次问一个问题。
 ```
 
 如果你拍了分享会上的领取图，可以把图发给 Codex，附一句「帮我装上图里的 Skill，然后就来采访我吧。」
@@ -36,7 +38,9 @@
 
 **补一句，或写成独立的 Skill。** 建议新建前会先了解你有没有同类 Skill。已有规则却漏了执行，就先找漏在哪一步。只有这一次才需要的做法，留在这次工作里。要按使用次数回顾，可以为每份 Skill 分别约定周期和可核对的记录。[查看制作和迭代方法](describe-a-decision/references/write-skill.md)
 
-**需要时再开定时复盘。** 安装后默认关闭。你可以这样说。
+**只盘点一次。** 选出要看的 Skill 和工作记录，约定回看时段。它会区分没有机会用、用了却漏做、规则已过时。只看一次，不会接着读历史。
+
+**想定期回顾。** 同意后，确认可查看的资料、排除项、回看时段、频率、时区和提醒位置。能读到资料并查重后，它会用平台的定时功能创建和核对任务。只想定期收到一道访谈问题也可以。你可以这样说。
 
 > 我想每天看看哪些做法值得留下，每周再盘点一次我选的 Skill 清单。先和我确认看哪些工作、允许回看多久、几点在哪里提醒，检查定时运行时能否读取正文。如果已有类似早报，先问我能不能合并。
 
@@ -44,8 +48,8 @@
 
 ## 版本与核对
 
-v3.1 把名字改为「沉沉淀淀又一天」。安装目录仍为 `describe-a-decision`。如果已经安装过同名版本，升级前请先比较差异、备份自己的修改，一次只启用一份。
+v3.2 增加主动邀请，安装目录仍为 `describe-a-decision`。如果已经安装过同名版本，升级前请先比较差异、备份自己的修改，一次只启用一份。
 
-完整安装包 `skill.zip` 共 8,883 字节，包含主文件、两份参考说明和一份工具配置。SHA-256 为 `c9726e7210e50da46a344c7b7ac5de9b9bfc38de90e11d85057a40ff94edc2df`。
+完整安装包 `skill.zip` 共 9,871 字节，包含主文件、两份参考说明和一份工具配置。SHA-256 为 `53ea552f4c8ca06c9b090a60b5a5698cd9214a59a4832ed821f3c846fa882be8`。
 
-历史版本　[v3](https://github.com/olafifi/why/tree/v3)　·　[v2](https://github.com/olafifi/why/tree/v2)　·　[v1](https://github.com/olafifi/why/tree/v1)
+历史版本　[v3.1](https://github.com/olafifi/why/tree/v3.1)　·　[v3](https://github.com/olafifi/why/tree/v3)　·　[v2](https://github.com/olafifi/why/tree/v2)　·　[v1](https://github.com/olafifi/why/tree/v1)
