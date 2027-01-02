@@ -1,4 +1,4 @@
 interface:
-  display_name: "你是怎么判断的？"
-  short_description: "聊一件做过的事，找出值得留下的经验，也能回顾对话和盘点旧 Skill"
-  default_prompt: "用 $describe-a-decision 从我最近做过的一件事开始采访我。一次问一个问题，帮我找出下次还用得上的判断，看看值不值得写成 Skill。"
+  display_name: "沉沉淀淀又一天"
+  short_description: "聊一件刚做完的事，找出值得留下的经验，也能回看对话、盘点旧 Skill"
+  default_prompt: "用 $describe-a-decision 采访我，从最近做过的一件事聊起，一次只问一个问题，帮我找到一条下次用得上的经验。"
