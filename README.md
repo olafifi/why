@@ -6,16 +6,16 @@
 
 自己做的，就聊当时为什么多看了一眼。AI 起草的，就看看你最后改了哪一句。用过 Skill 的，可以一起查它漏了哪一步。几种方式混着用也行。最后留下一条下次能直接用的提醒。
 
-第一次聊出一条有用的经验后，它会主动问你要不要定期复盘。看得到你有多份工作 Skill 时，它还会邀请你一起盘点。可以只盘点一次、选定期复盘、两项都选，或聊到这里。安装时不会启动任务。
+第一次聊出一条有用的经验后，它会问你要不要开启「每日对话交付复盘」。看得到你有多份工作 Skill 时，它还会邀请你一起盘点。可以只盘点一次、选定期复盘、两项都选，或聊到这里。安装时不会启动任务。
 
-## 领取 v3.2
+## 领取 v3.3
 
-**[下载完整安装包](https://raw.githubusercontent.com/olafifi/why/v3.2/skill.zip)**　·　[查看 Skill 目录](https://github.com/olafifi/why/tree/v3.2/describe-a-decision)　·　[阅读访谈规则](describe-a-decision/SKILL.md)
+**[下载完整安装包](https://raw.githubusercontent.com/olafifi/why/v3.3/skill.zip)**　·　[查看 Skill 目录](https://github.com/olafifi/why/tree/v3.3/describe-a-decision)　·　[阅读访谈规则](describe-a-decision/SKILL.md)
 
 在能访问 GitHub 的 Codex 里复制这句话。
 
 ```text
-请用 $skill-installer 安装 https://github.com/olafifi/why/tree/v3.2/describe-a-decision 里的完整 Skill。已有同名版本就先告诉我差异，别直接覆盖。装好后，请阅读这份 Skill，从我最近做过的一件事开始采访我，一次问一个问题。
+请用 $skill-installer 安装 https://github.com/olafifi/why/tree/v3.3/describe-a-decision 里的完整 Skill。已有同名版本就先告诉我差异，别直接覆盖。装好后，请阅读这份 Skill，从我最近做过的一件事开始采访我，一次问一个问题。
 ```
 
 如果你拍了分享会上的领取图，可以把图发给 Codex，附一句「帮我装上图里的 Skill，然后就来采访我吧。」
@@ -40,16 +40,24 @@
 
 **只盘点一次。** 选出要看的 Skill 和工作记录，约定回看时段。它会区分没有机会用、用了却漏做、规则已过时。只看一次，不会接着读历史。
 
-**想定期回顾。** 同意后，确认可查看的资料、排除项、回看时段、频率、时区和提醒位置。能读到资料并查重后，它会用平台的定时功能创建和核对任务。只想定期收到一道访谈问题也可以。你可以这样说。
+## 每日对话交付复盘
 
-> 我想每天看看哪些做法值得留下，每周再盘点一次我选的 Skill 清单。先和我确认看哪些工作、允许回看多久、几点在哪里提醒，检查定时运行时能否读取正文。如果已有类似早报，先问我能不能合并。
+昨天说好要改的事，最后那一版真的改了吗？它可以每天对照你选的工作对话和成果，把答案放在一份报告里。
 
-定时回顾需要平台支持定时运行，并能读取你允许的工作记录。只看得到标题时，可以手动选几段对话做一次复盘。提醒只给建议，不会自动改动或删除 Skill。缺少使用记录或近期没用过，都不足以判断它已经过时。[查看复盘和盘点规则](describe-a-decision/references/daily-review.md)
+1. 先告诉你实际看了多少段对话，几项确认漏做，几项只做了一部分。拿不到最终版会写「无法核实」。还在讨论的建议、已取消的要求不算漏做。
+2. 先讲最值得回看的事，指出原要求、交付证据和下一步。其他已确认的缺口也会列全。如果允许跨天核对，还能跟进之前没收尾的事。
+3. 最后看看哪些做法值得留下，哪些旧规则需要调整。没有依据就不凑数。只给建议，改不改由你定。
+
+> 我想开每日对话交付复盘，每天早上 8 点发到这里。先跟我确认时区、允许看的对话和成果、排除哪些内容、能往前看多久。有类似任务先问我能不能合并。
+
+可以换时间、改频率，也可以只试一次。每天早上 8 点运行时，默认提议回看前一天 8 点到当天 8 点，不重复算边界处的消息。还想定期盘点整份 Skill 清单，可以另外指定范围和频率，合在同一份报告里。
+
+需要平台支持定时运行，并能读取你允许的资料。确认后会查重、创建并核对任务。只能读到标题时，可以手动提供片段，或者只让它定期发来一个访谈问题。安装、单次试用都不会开启定时任务。[查看复盘和盘点规则](describe-a-decision/references/daily-review.md)
 
 ## 版本与核对
 
-v3.2 增加主动邀请，安装目录仍为 `describe-a-decision`。如果已经安装过同名版本，升级前请先比较差异、备份自己的修改，一次只启用一份。
+v3.3 把定期回顾升级为「每日对话交付复盘」，安装目录仍为 `describe-a-decision`。如果已经安装过同名版本，升级前请先比较差异、备份自己的修改，一次只启用一份。
 
-完整安装包 `skill.zip` 共 9,871 字节，包含主文件、两份参考说明和一份工具配置。SHA-256 为 `53ea552f4c8ca06c9b090a60b5a5698cd9214a59a4832ed821f3c846fa882be8`。
+完整安装包 `skill.zip` 共 10,765 字节，包含主文件、两份参考说明和一份工具配置。SHA-256 为 `4005439cb2712ab5e12b5975eef5b5afc0f1ef0c1860b07e886300b997b450ba`。
 
-历史版本　[v3.1](https://github.com/olafifi/why/tree/v3.1)　·　[v3](https://github.com/olafifi/why/tree/v3)　·　[v2](https://github.com/olafifi/why/tree/v2)　·　[v1](https://github.com/olafifi/why/tree/v1)
+历史版本　[v3.2](https://github.com/olafifi/why/tree/v3.2)　·　[v3.1](https://github.com/olafifi/why/tree/v3.1)　·　[v3](https://github.com/olafifi/why/tree/v3)　·　[v2](https://github.com/olafifi/why/tree/v2)　·　[v1](https://github.com/olafifi/why/tree/v1)
